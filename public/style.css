@@ -40,3 +40,30 @@ button:active:not(:disabled){scale:.98}
 button:disabled::before{clip-path:circle(0 at 50% 50%)}
 .theme-transitioning header button,.theme-transitioning main button{transition:transform .22s ease-out,box-shadow .3s ease,color .25s ease,border-color .3s ease,background-color .4s ease}
 @media(prefers-reduced-motion:reduce){button,button::before{transition:none!important;transform:none!important}button:active:not(:disabled){scale:1}}
+/* More readable interface copy while retaining the existing visual hierarchy. */
+body{font-size:16px}
+.lead{font-size:16px;line-height:1.7}
+.eyebrow{font-size:11px}
+.notice{font-size:14px}
+button{font-size:14px}
+.textbutton{font-size:14px}
+h2{font-size:18px}h2 span{font-size:12px}
+h3{font-size:18px}
+.privacy{font-size:13px}
+.brand small{font-size:9px}
+.modelstamp small{font-size:12px}.badge{font-size:10px}
+.dropzone p{font-size:14px}.dropzone small{font-size:12px}
+.fileline{font-size:13px}
+.hint{font-size:12px;line-height:1.7}
+.state{font-size:12px}
+#placeholder p{font-size:14px}
+.scale{font-size:11px}
+.interpretation{font-size:14px}
+dl{font-size:13px}
+.evidence p:not(.eyebrow){font-size:13px}
+summary{font-size:15px}.details{font-size:14px}
+footer{font-size:12px}
+#status{font-size:13px}#error{font-size:14px}
+.back-link{font-size:14px}
+@media(max-width:600px){.brand small{font-size:8px;letter-spacing:.7px}.theme-toggle{font-size:13px}.back-link{font-size:12px}.notice{font-size:13px}.lead{font-size:15px}}
+@media(max-width:400px){.dropzone h3{font-size:16px}.dropzone p{font-size:13px}.dropzone small{font-size:11px}.fileline{font-size:12px}}
