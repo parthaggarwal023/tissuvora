@@ -3,7 +3,13 @@
   const system = window.matchMedia('(prefers-color-scheme: dark)');
   let preference;
   try { preference = localStorage.getItem('tissuvora-theme'); } catch (_) {}
-  function apply(theme) {
+  let transitionTimer;
+  function apply(theme, animate = false) {
+    if (animate) {
+      clearTimeout(transitionTimer);
+      root.classList.add('theme-transitioning');
+      transitionTimer = setTimeout(() => root.classList.remove('theme-transitioning'), 450);
+    }
     root.dataset.theme = theme;
     const button = document.querySelector('.theme-toggle');
     if (button) {
@@ -19,10 +25,10 @@
     document.querySelector('.theme-toggle')?.addEventListener('click', () => {
       preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
       try { localStorage.setItem('tissuvora-theme', preference); } catch (_) {}
-      apply(preference);
+      apply(preference, true);
     });
   });
   system.addEventListener('change', event => {
-    if (preference !== 'light' && preference !== 'dark') apply(event.matches ? 'dark' : 'light');
+    if (preference !== 'light' && preference !== 'dark') apply(event.matches ? 'dark' : 'light', true);
   });
 })();
