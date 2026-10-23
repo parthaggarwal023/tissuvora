@@ -24,4 +24,8 @@ The included demonstration image is from Rahman et al., Histopathological imagin
 
 Production website: https://oral-vercel.vercel.app
 
+GitHub repository: https://github.com/parthaggarwal023/tissuvora
+
+The Vercel project is connected to this repository. Pushes to `main` trigger production deployments; pull requests receive preview deployments.
+
 Keep environment files and `.vercel` account configuration out of version control.
