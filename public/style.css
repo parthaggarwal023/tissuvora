@@ -28,3 +28,15 @@ header{height:100px;gap:20px}.brand{letter-spacing:0;font-size:22px;gap:12px;fle
 #output .hint:empty{display:none}
 @media(max-width:850px){.workspace{grid-template-columns:minmax(0,1fr)}.workspace .card{padding:16px}#output #download{margin-top:20px}}
 @media(max-width:400px){#empty{padding:12px}.dropzone h3{font-size:14px}.dropzone p{font-size:11px}}
+/* Cursor-origin fill with a restrained magnetic lift. */
+:root{--button-hover:#5b21b6;--button-hover-ink:#fff;--button-shadow:0 7px 18px #4c1d9526}
+:root[data-theme="dark"]{--button-hover:#fff;--button-hover-ink:#241137;--button-shadow:0 8px 24px #0006,0 1px 0 #ffffff26}
+button{position:relative;isolation:isolate;overflow:hidden;transform-origin:center;transition:transform .22s ease-out,box-shadow .3s ease,color .25s ease,border-color .3s ease;--hover-x:50%;--hover-y:50%;--hover-radius:600px}
+button::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;background:var(--button-hover);clip-path:circle(0 at var(--hover-x) var(--hover-y));transition:clip-path .48s cubic-bezier(.22,1,.36,1)}
+button:hover:not(:disabled){filter:none}
+button.pointer-hover:not(:disabled),button:focus-visible:not(:disabled){color:var(--button-hover-ink);border-color:var(--button-hover);box-shadow:var(--button-shadow)}
+button.pointer-hover:not(:disabled)::before,button:focus-visible:not(:disabled)::before{clip-path:circle(var(--hover-radius) at var(--hover-x) var(--hover-y))}
+button:active:not(:disabled){scale:.98}
+button:disabled::before{clip-path:circle(0 at 50% 50%)}
+.theme-transitioning header button,.theme-transitioning main button{transition:transform .22s ease-out,box-shadow .3s ease,color .25s ease,border-color .3s ease,background-color .4s ease}
+@media(prefers-reduced-motion:reduce){button,button::before{transition:none!important;transform:none!important}button:active:not(:disabled){scale:1}}
