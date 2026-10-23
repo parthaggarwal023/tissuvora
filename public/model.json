@@ -1,0 +1,38 @@
+{
+  "chunks": [
+    {
+      "file": "model-0.bin",
+      "size": 8388608,
+      "sha256": "193efd31584cccd925ae77ee03f2252a69cc13b6cf4a7ab35f9979d43a792f17"
+    },
+    {
+      "file": "model-1.bin",
+      "size": 8388608,
+      "sha256": "cd62fb619c53d0905eb2ff75204f0b0ec530f22dd95067fc647ee32c39d4df89"
+    },
+    {
+      "file": "model-2.bin",
+      "size": 8388608,
+      "sha256": "251ed9dab328331998c8b410103634bb08d7afac75f79ac94a2757b8df2cc0dd"
+    },
+    {
+      "file": "model-3.bin",
+      "size": 8388608,
+      "sha256": "f55cfda79258dfc734649aaec9cd60d4deb94256815b76bad86034cb977547a6"
+    },
+    {
+      "file": "model-4.bin",
+      "size": 8388608,
+      "sha256": "c84bedde89a5c8dba87a9925653651044aaa1659c61bea5b8aa06a0b32a0d7a0"
+    },
+    {
+      "file": "model-5.bin",
+      "size": 2756498,
+      "sha256": "cf22d8bc0f98816412cb460a94c09f94dd1628a7c01a2fcaf83186c88ed659d4"
+    }
+  ],
+  "size": 44699538,
+  "sha256": "140190cc6163382370704cf8601c8c8975837084f68ade9e4a2fcf55b52d6e24",
+  "input": 384,
+  "checkpoint": "384px ResNet18, epoch 10"
+}
