@@ -1,0 +1,49 @@
+{
+  "source": "Alexandria oral histology dataset",
+  "license": "CC BY 4.0",
+  "url": "https://doi.org/10.17632/7m9zkcx539.1",
+  "slides": [
+    {
+      "file": "examples/slide-1.jpg",
+      "name": "Sample 1",
+      "label": "Non-tumour",
+      "magnification": "100\u00d7",
+      "source_file": "Second set/100x normal epithelium/Case 1. 1.jpg"
+    },
+    {
+      "file": "examples/slide-2.jpg",
+      "name": "Sample 2",
+      "label": "Tumour",
+      "magnification": "100\u00d7",
+      "source_file": "Second set/100X OSCC/Case 1. 1.jpg"
+    },
+    {
+      "file": "examples/slide-3.jpg",
+      "name": "Sample 3",
+      "label": "Non-tumour",
+      "magnification": "400\u00d7",
+      "source_file": "First set/400X normal epithelium/Case 1. 1.jpg"
+    },
+    {
+      "file": "examples/slide-4.jpg",
+      "name": "Sample 4",
+      "label": "Tumour",
+      "magnification": "400\u00d7",
+      "source_file": "First set/400x OSCC/Case 1. 1.jpg"
+    },
+    {
+      "file": "examples/slide-5.jpg",
+      "name": "Sample 5",
+      "label": "Non-tumour",
+      "magnification": "100\u00d7",
+      "source_file": "Second set/100x normal epithelium/Case 10. 8.jpg"
+    },
+    {
+      "file": "examples/slide-6.jpg",
+      "name": "Sample 6",
+      "label": "Tumour",
+      "magnification": "100\u00d7",
+      "source_file": "Second set/100X OSCC/Case 11. 3.jpg"
+    }
+  ]
+}
