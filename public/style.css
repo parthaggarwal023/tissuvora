@@ -97,3 +97,5 @@ html{scroll-behavior:smooth}
 body>header,body>main{position:relative;z-index:1}
 body>main{background:var(--paper)}
 body:has(.brand-hero)>header{box-shadow:0 -12px 40px #16072d1a}
+
+.workspace-layer{position:relative;z-index:1;background:var(--paper);min-height:100svh;box-shadow:0 -12px 40px #16072d1a}.workspace-layer header{position:relative}.theme-transitioning .workspace-layer{transition:background-color .4s ease}
