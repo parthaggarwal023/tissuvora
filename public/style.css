@@ -73,3 +73,22 @@ footer{font-size:12px}
 @media(max-width:600px){.how-to{padding:20px}.how-to ol{grid-template-columns:1fr}.sample-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sample-gallery{padding:16px}.sample-name{font-size:13px;padding:10px}.sample-label{padding:0 10px 10px;font-size:11px}.actions{flex-direction:column}}
 
 .upload .sample-gallery{margin:18px 0 0;padding:16px}.upload .sample-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.upload .sample-gallery .sectionhead{gap:12px}.upload .sample-gallery h2{font-size:16px}.upload .sample-gallery>p{font-size:13px}.upload .sample-name{font-size:13px}.upload .sample-label{font-size:11px}
+/* Full-screen brand opening; the research workspace follows in normal flow. */
+html{scroll-behavior:smooth}
+.brand-hero{position:relative;isolation:isolate;min-height:640px;height:100svh;display:grid;place-items:center;overflow:hidden;background:var(--paper);color:var(--ink)}
+.hero-image,.hero-tint{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.hero-image{background-size:cover;background-position:center;transition:opacity .6s ease}
+.hero-image-light{background-image:url('banner-light.png');opacity:1}.hero-image-dark{background-image:url('banner-dark.png');opacity:0}
+[data-theme="dark"] .hero-image-light{opacity:0}[data-theme="dark"] .hero-image-dark{opacity:1}
+.hero-tint{background:radial-gradient(ellipse at center,#f7f1ffb3 0%,#ede0ff66 48%,#6d28d922 100%);transition:background-color .4s ease}
+[data-theme="dark"] .hero-tint{background:radial-gradient(ellipse at center,#13092366 0%,#13092333 45%,#16072d66 100%)}
+.hero-toolbar{position:absolute;top:30px;left:5vw;right:5vw;display:flex;justify-content:space-between;align-items:center;gap:20px}.hero-toolbar>span{font-size:10px;letter-spacing:2.5px;font-weight:600}.hero-toolbar .theme-toggle{background:var(--surface);border-color:var(--line)}
+.hero-brand{text-align:center;padding:30px;display:flex;flex-direction:column;align-items:center;animation:hero-arrive 1.1s ease both}
+.hero-logo .brand-logo{width:clamp(100px,11vw,160px);height:clamp(90px,10vw,144px)}
+.hero-name{font-size:clamp(56px,8vw,112px);line-height:1.05;letter-spacing:-3px;font-weight:500;margin:8px 0 26px}
+.hero-tagline{font-size:clamp(10px,1.05vw,15px);font-weight:600;letter-spacing:3.5px;line-height:1.9;margin:0}.mobile-break{display:none}
+.hero-scroll{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none;font-size:11px;letter-spacing:2px;text-transform:uppercase;white-space:nowrap;padding:8px 20px}.scroll-line{height:32px;width:1px;background:currentColor;opacity:.6}.hero-scroll:hover{color:var(--highlight)}
+#research-workspace{scroll-margin-top:0}
+@keyframes hero-arrive{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.brand-hero{min-height:540px}.hero-image{background-position:42% center}.hero-toolbar{top:20px;left:20px;right:20px}.hero-toolbar>span{font-size:8px;max-width:150px;line-height:1.8}.hero-brand{padding:20px}.hero-tagline{letter-spacing:2.3px}.mobile-break{display:block}.hero-name{letter-spacing:-2px}.hero-scroll{bottom:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-brand{animation:none}.hero-image{transition:none}}
