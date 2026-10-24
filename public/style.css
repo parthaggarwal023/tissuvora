@@ -92,3 +92,8 @@ html{scroll-behavior:smooth}
 @keyframes hero-arrive{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){.brand-hero{min-height:540px}.hero-image{background-position:42% center}.hero-toolbar{top:20px;left:20px;right:20px}.hero-toolbar>span{font-size:8px;max-width:150px;line-height:1.8}.hero-brand{padding:20px}.hero-tagline{letter-spacing:2.3px}.mobile-break{display:block}.hero-name{letter-spacing:-2px}.hero-scroll{bottom:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-brand{animation:none}.hero-image{transition:none}}
+/* The stationary opening stays behind an opaque scrolling workspace layer. */
+.brand-hero{position:sticky;top:0;z-index:0}
+body>header,body>main{position:relative;z-index:1}
+body>main{background:var(--paper)}
+body:has(.brand-hero)>header{box-shadow:0 -12px 40px #16072d1a}
