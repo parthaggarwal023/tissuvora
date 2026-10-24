@@ -99,3 +99,10 @@ body>main{background:var(--paper)}
 body:has(.brand-hero)>header{box-shadow:0 -12px 40px #16072d1a}
 
 .workspace-layer{position:relative;z-index:1;background:var(--paper);min-height:100svh;box-shadow:0 -12px 40px #16072d1a}.workspace-layer header{position:relative}.theme-transitioning .workspace-layer{transition:background-color .4s ease}
+
+/* Editorial wordmark typography for the Tissuvora brand. */
+.hero-name,.brand-wordmark{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:normal;letter-spacing:-.045em;font-kerning:normal}
+.hero-name{font-size:clamp(76px,10vw,144px);line-height:1;margin:8px 0 28px}
+.brand-wordmark{display:block;font-size:34px;line-height:1}
+.brand small{margin-top:8px}
+@media(max-width:600px){.brand-wordmark{font-size:30px}.hero-name{font-size:clamp(66px,16vw,96px)}}
