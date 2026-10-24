@@ -18,7 +18,7 @@ Images are processed in the browser. The model runtime and weights are served as
 
 ## Data attribution
 
-The included demonstration image is from Rahman et al., Histopathological imaging database for Oral Cancer analysis, CC BY 4.0: https://doi.org/10.17632/ftmp4cvtmb.2 . See the evaluation page for further provenance and limitations.
+The included demonstration image is from the Alexandria oral histology dataset, CC BY 4.0: https://doi.org/10.17632/7m9zkcx539.1 . See the evaluation page for further provenance and limitations.
 
 ## Deployment
 
