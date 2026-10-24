@@ -2,7 +2,8 @@
 document.addEventListener('DOMContentLoaded', () => {
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  document.querySelectorAll('button').forEach(button => {
+  function setupButtons(){document.querySelectorAll('button').forEach(button => {
+    if(button.dataset.hoverReady)return;button.dataset.hoverReady='true';
     function reset() {
       button.classList.remove('pointer-hover');
       button.style.removeProperty('transform');
@@ -29,5 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
     button.addEventListener('pointercancel', reset);
     button.addEventListener('blur', reset);
     new MutationObserver(() => { if (button.disabled) reset(); }).observe(button, {attributes: true, attributeFilter: ['disabled']});
-  });
+  });}
+  setupButtons();
+  document.addEventListener('tissuvora:result-ready', setupButtons);
 });
