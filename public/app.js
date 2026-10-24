@@ -16,7 +16,7 @@ $('example').onclick=()=>showGallery($('sample-gallery').hidden);
 $('close-gallery').onclick=()=>{showGallery(false);$('example').focus();};
 document.querySelectorAll('[data-sample]').forEach(button=>button.addEventListener('click',async()=>{
  if(busy)return;button.disabled=true;
- try{const r=await fetch(button.dataset.sample);if(!r.ok)throw Error('Sample unavailable. Please try another slide.');await choose(new File([await r.blob()],button.dataset.name.toLowerCase().replace(' ','-')+'.jpg',{type:'image/jpeg'}),true);if(selected){showGallery(false);$('run').focus();}}
+ try{const r=await fetch(button.dataset.sample);if(!r.ok)throw Error('Sample unavailable. Please try another slide.');await choose(new File([await r.blob()],button.dataset.name.toLowerCase().replace(' ','-')+'.jpg',{type:'image/jpeg'}),true);if(selected){showGallery(false);$('run').focus({preventScroll:true});requestAnimationFrame(()=>$('dropzone').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'}));}}
  catch(e){fail(e.message);}finally{button.disabled=false;}
 }));
 async function sha(buffer){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buffer))).map(x=>x.toString(16).padStart(2,'0')).join('');}
