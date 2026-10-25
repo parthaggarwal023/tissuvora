@@ -29,3 +29,7 @@ GitHub repository: https://github.com/parthaggarwal023/tissuvora
 The Vercel project is connected to this repository. Pushes to `main` trigger production deployments; pull requests receive preview deployments.
 
 Keep environment files and `.vercel` account configuration out of version control.
+
+## Current deployed-model candidate
+
+NDB-UFES additional-source fine-tuning, validation-selected epoch 2 (24 October 2026). Source: https://doi.org/10.17632/bbmmm4wgr8.4 (CC BY 4.0). 92 new training images, total 2,055; new-source validation/test groups kept separate. Model manifest records the checkpoint SHA256 and versioned chunks. See the evaluation page for measured results and trade-offs.
