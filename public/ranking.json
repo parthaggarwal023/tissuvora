@@ -1,0 +1,70 @@
+{
+  "model_id": "tissuvora-oral-six-v2",
+  "sha256": "bc7bfca8b885d03ee96f5d9532981731222866de7606204d5c5f0e2b350b4ae5",
+  "size": 44720681,
+  "input": 384,
+  "classes": [
+    {
+      "id": "OSCC",
+      "name": "Oral squamous cell carcinoma",
+      "cancer": true
+    },
+    {
+      "id": "ACC",
+      "name": "Adenoid cystic carcinoma",
+      "cancer": true
+    },
+    {
+      "id": "MEC",
+      "name": "Mucoepidermoid carcinoma",
+      "cancer": true
+    },
+    {
+      "id": "MM",
+      "name": "Oral melanoma",
+      "cancer": true
+    },
+    {
+      "id": "NORM",
+      "name": "Normal oral mucosa",
+      "cancer": false
+    },
+    {
+      "id": "PA",
+      "name": "Pleomorphic adenoma (benign)",
+      "cancer": false
+    }
+  ],
+  "chunks": [
+    {
+      "file": "rank-v2-0.bin",
+      "size": 8388608,
+      "sha256": "cbb241bcf3f041af74f6062b75dc5b5be86456a309592468a0ae8d0c44291363"
+    },
+    {
+      "file": "rank-v2-1.bin",
+      "size": 8388608,
+      "sha256": "e23e42bcf62be4068a6883c397654ea65a1571fc7259e106696055a4c507c410"
+    },
+    {
+      "file": "rank-v2-2.bin",
+      "size": 8388608,
+      "sha256": "cf348f98ce9515e5d39a2271463c51b618ec1f7454598b14c3ea0353cce1e779"
+    },
+    {
+      "file": "rank-v2-3.bin",
+      "size": 8388608,
+      "sha256": "79b00e68b3ea33ac60498ee5500edb1c64f42ca9d9ed577303a574ec25b7d892"
+    },
+    {
+      "file": "rank-v2-4.bin",
+      "size": 8388608,
+      "sha256": "f75f58d41fb50e25ae0faf3598f084c254ce0b26553828bb14a6dbc629cb37ae"
+    },
+    {
+      "file": "rank-v2-5.bin",
+      "size": 2777641,
+      "sha256": "355821252b093076939f5bb5363104dabf19d7ff674701e5e0cb1288eb19301b"
+    }
+  ]
+}
